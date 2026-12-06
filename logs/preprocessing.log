@@ -1,0 +1,8 @@
+INFO Loaded 32581 rows and 12 columns
+INFO Generated summary statistics
+INFO Found 4011 missing values before imputation
+INFO Filled 895 missing values in person_emp_length with 4.0
+INFO Filled 3116 missing values in loan_int_rate with 10.99
+INFO Found 0 missing values after imputation
+INFO Applied Min-Max normalization to 7 numerical features
+INFO Saved datasets and reports
