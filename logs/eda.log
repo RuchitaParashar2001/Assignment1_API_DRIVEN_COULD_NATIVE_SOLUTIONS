@@ -1,0 +1,121 @@
+2026-12-06 19:42:49,783 | INFO    | credit_risk.eda | ===== EDA run 20261206T141249Z started =====
+2026-12-06 19:42:49,807 | INFO    | credit_risk.eda | [M2.01] START  Dataset analysis
+2026-12-06 19:42:49,843 | WARNING | credit_risk.eda | Input has 165 duplicate rows (M1.10 not applied?)
+2026-12-06 19:42:49,843 | WARNING | credit_risk.eda | Input has implausible values {'age_over_100': 5, 'emp_length_over_age_minus_14': 2} (M1.11 not applied?)
+2026-12-06 19:42:49,844 | INFO    | credit_risk.eda | Rows=32581, Cols=12, Default rate=21.82%
+2026-12-06 19:42:49,844 | INFO    | credit_risk.eda | [M2.01] DONE   Dataset analysis in 0.036s
+2026-12-06 19:42:49,844 | INFO    | credit_risk.eda | [M2.02] START  Numerical correlation (Pearson)
+2026-12-06 19:42:49,860 | INFO    | credit_risk.eda | Strong correlation: person_age ~ cb_person_cred_hist_length r=0.86
+2026-12-06 19:42:49,861 | INFO    | credit_risk.eda | Strong correlation: loan_amnt ~ loan_percent_income r=0.57
+2026-12-06 19:42:49,861 | INFO    | credit_risk.eda | [M2.02] DONE   Numerical correlation (Pearson) in 0.017s
+2026-12-06 19:42:49,863 | INFO    | credit_risk.eda | [M2.05] START  Binning (age, income, loan amount)
+2026-12-06 19:42:49,867 | INFO    | credit_risk.eda | person_age_group: {'<=25': 15352, '26-35': 13763, '36-45': 2814, '46-60': 582, '60+': 70}
+2026-12-06 19:42:49,869 | INFO    | credit_risk.eda | person_income_group: {'<25K': 2469, '25-50K': 11613, '50-75K': 9622, '75-100K': 4670, '100-150K': 3070, '150K+': 1137}
+2026-12-06 19:42:49,871 | INFO    | credit_risk.eda | loan_amnt_group: {'<5K': 9489, '5-10K': 12040, '10-15K': 6123, '15-20K': 2789, '20K+': 2140}
+2026-12-06 19:42:49,871 | INFO    | credit_risk.eda | [M2.05] DONE   Binning (age, income, loan amount) in 0.008s
+2026-12-06 19:42:49,956 | INFO    | credit_risk.eda | [M2.03] START  Categorical association (Chi-square + Cramér's V)
+2026-12-06 19:42:50,126 | INFO    | credit_risk.eda | [M2.03] DONE   Categorical association (Chi-square + Cramér's V) in 0.17s
+2026-12-06 19:42:50,128 | INFO    | credit_risk.eda | [M2.06] START  Encoding (loan purpose, home ownership, loan grade)
+2026-12-06 19:42:50,140 | INFO    | credit_risk.eda | Encoded dataset shape: (32581, 20)
+2026-12-06 19:42:50,140 | INFO    | credit_risk.eda | [M2.06] DONE   Encoding (loan purpose, home ownership, loan grade) in 0.012s
+2026-12-06 19:42:50,224 | INFO    | credit_risk.eda | [M2.09] START  Feature importance (Random Forest)
+2026-12-06 19:42:51,943 | INFO    | credit_risk.eda | RF hold-out metrics: {'model': 'RandomForestClassifier', 'params': {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 5, 'class_weight': 'balanced', 'random_state': 42}, 'train_rows': 26064, 'test_rows': 6517, 'accuracy': 0.9165, 'f1_default': 0.7972, 'roc_auc': 0.9305}
+2026-12-06 19:42:51,943 | INFO    | credit_risk.eda | [M2.09] DONE   Feature importance (Random Forest) in 1.719s
+2026-12-06 19:42:51,944 | INFO    | credit_risk.eda | [M2.04] START  Correlation heatmap
+2026-12-06 19:42:52,179 | INFO    | credit_risk.eda | [M2.04] DONE   Correlation heatmap in 0.234s
+2026-12-06 19:42:52,179 | INFO    | credit_risk.eda | [M2.04] START  Correlation heatmap
+2026-12-06 19:42:52,299 | INFO    | credit_risk.eda | [M2.04] DONE   Correlation heatmap in 0.12s
+2026-12-06 19:42:52,299 | INFO    | credit_risk.eda | [M2.07] START  Univariate analysis charts
+2026-12-06 19:42:53,209 | INFO    | credit_risk.eda | [M2.07] DONE   Univariate analysis charts in 0.91s
+2026-12-06 19:42:53,210 | INFO    | credit_risk.eda | [M2.08] START  Bivariate analysis charts (feature vs loan status)
+2026-12-06 19:42:54,168 | INFO    | credit_risk.eda | [M2.08] DONE   Bivariate analysis charts (feature vs loan status) in 0.958s
+2026-12-06 19:42:54,168 | INFO    | credit_risk.eda | [M2.10] START  Feature importance chart
+2026-12-06 19:42:54,300 | INFO    | credit_risk.eda | [M2.10] DONE   Feature importance chart in 0.132s
+2026-12-06 19:42:54,300 | INFO    | credit_risk.eda | [M2.10] START  Feature importance chart
+2026-12-06 19:42:54,388 | INFO    | credit_risk.eda | [M2.10] DONE   Feature importance chart in 0.088s
+2026-12-06 19:42:54,389 | INFO    | credit_risk.eda | [M2.11] START  Business interpretation
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: Overall default rate is 21.8% (7,108 of 32,581 loans).
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: Top 5 predictors of default (Random Forest): loan_percent_income, loan_grade, person_income, loan_int_rate, person_home_ownership.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: loan_percent_income has a moderate positive correlation with default (r = 0.38): higher values go with more defaults.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: loan_int_rate has a moderate positive correlation with default (r = 0.32): higher values go with more defaults.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: person_income has a weak negative correlation with default (r = -0.14): lower values go with more defaults.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: loan_grade shows a strong association with default (Cramér's V = 0.41, p < 0.001).
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: person_income_group shows a moderate association with default (Cramér's V = 0.27, p < 0.001).
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: person_home_ownership shows a moderate association with default (Cramér's V = 0.24, p < 0.001).
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: loan_grade = G defaults at 98.4% (4.51x the average) vs 10.0% for A.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: person_income_group = <25K defaults at 52.2% (2.39x the average) vs 9.4% for 100-150K.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: cb_person_default_on_file = Y defaults at 37.8% (1.73x the average) vs 18.4% for N.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | Insight: loan_amnt_group = 20K+ defaults at 34.8% (1.59x the average) vs 18.0% for 5-10K.
+2026-12-06 19:42:54,407 | INFO    | credit_risk.eda | [M2.11] DONE   Business interpretation in 0.019s
+2026-12-06 19:42:54,409 | INFO    | credit_risk.eda | ===== EDA run 20261206T141249Z finished: 30 charts, 8 tables =====
+2026-12-06 20:12:52,001 | INFO    | credit_risk.eda | ===== EDA run 20261206T144252Z started =====
+2026-12-06 20:12:52,089 | INFO    | credit_risk.eda | [M2.01] START  Dataset analysis
+2026-12-06 20:12:52,172 | WARNING | credit_risk.eda | Input has 165 duplicate rows (M1.10 not applied?)
+2026-12-06 20:12:52,172 | WARNING | credit_risk.eda | Input has implausible values {'age_over_100': 5, 'emp_length_over_age_minus_14': 2} (M1.11 not applied?)
+2026-12-06 20:12:52,176 | INFO    | credit_risk.eda | Rows=32581, Cols=12, Default rate=21.82%
+2026-12-06 20:12:52,176 | INFO    | credit_risk.eda | [M2.01] DONE   Dataset analysis in 0.087s
+2026-12-06 20:12:52,177 | INFO    | credit_risk.eda | [M2.02] START  Numerical correlation (Pearson)
+2026-12-06 20:12:52,217 | INFO    | credit_risk.eda | Strong correlation: person_age ~ cb_person_cred_hist_length r=0.86
+2026-12-06 20:12:52,219 | INFO    | credit_risk.eda | Strong correlation: loan_amnt ~ loan_percent_income r=0.57
+2026-12-06 20:12:52,220 | INFO    | credit_risk.eda | [M2.02] DONE   Numerical correlation (Pearson) in 0.043s
+2026-12-06 20:12:52,228 | INFO    | credit_risk.eda | [M2.05] START  Binning (age, income, loan amount)
+2026-12-06 20:12:52,240 | INFO    | credit_risk.eda | person_age_group: {'<=25': 15352, '26-35': 13763, '36-45': 2814, '46-60': 582, '60+': 70}
+2026-12-06 20:12:52,242 | INFO    | credit_risk.eda | person_income_group: {'<25K': 2469, '25-50K': 11613, '50-75K': 9622, '75-100K': 4670, '100-150K': 3070, '150K+': 1137}
+2026-12-06 20:12:52,251 | INFO    | credit_risk.eda | loan_amnt_group: {'<5K': 9489, '5-10K': 12040, '10-15K': 6123, '15-20K': 2789, '20K+': 2140}
+2026-12-06 20:12:52,251 | INFO    | credit_risk.eda | [M2.05] DONE   Binning (age, income, loan amount) in 0.023s
+2026-12-06 20:12:52,580 | INFO    | credit_risk.eda | [M2.03] START  Categorical association (Chi-square + Cramér's V)
+2026-12-06 20:12:52,996 | INFO    | credit_risk.eda | [M2.03] DONE   Categorical association (Chi-square + Cramér's V) in 0.418s
+2026-12-06 20:12:53,004 | INFO    | credit_risk.eda | [M2.06] START  Encoding (loan purpose, home ownership, loan grade)
+2026-12-06 20:12:53,029 | INFO    | credit_risk.eda | Encoded dataset shape: (32581, 20)
+2026-12-06 20:12:53,029 | INFO    | credit_risk.eda | [M2.06] DONE   Encoding (loan purpose, home ownership, loan grade) in 0.026s
+2026-12-06 20:12:53,237 | INFO    | credit_risk.eda | [M2.09] START  Feature importance (Random Forest)
+2026-12-06 20:12:56,980 | INFO    | credit_risk.eda | RF hold-out metrics: {'model': 'RandomForestClassifier', 'params': {'n_estimators': 200, 'max_depth': 12, 'min_samples_leaf': 5, 'class_weight': 'balanced', 'random_state': 42}, 'train_rows': 26064, 'test_rows': 6517, 'accuracy': 0.9165, 'f1_default': 0.7972, 'roc_auc': 0.9305}
+2026-12-06 20:12:56,984 | INFO    | credit_risk.eda | [M2.09] DONE   Feature importance (Random Forest) in 3.748s
+2026-12-06 20:12:56,990 | INFO    | credit_risk.eda | [M2.04] START  Correlation heatmap
+2026-12-06 20:12:57,665 | INFO    | credit_risk.eda | [M2.04] DONE   Correlation heatmap in 0.675s
+2026-12-06 20:12:57,666 | INFO    | credit_risk.eda | [M2.04] START  Correlation heatmap
+2026-12-06 20:12:57,938 | INFO    | credit_risk.eda | [M2.04] DONE   Correlation heatmap in 0.272s
+2026-12-06 20:12:57,939 | INFO    | credit_risk.eda | [M2.07] START  Univariate analysis charts
+2026-12-06 20:13:00,764 | INFO    | credit_risk.eda | [M2.07] DONE   Univariate analysis charts in 2.825s
+2026-12-06 20:13:00,765 | INFO    | credit_risk.eda | [M2.08] START  Bivariate analysis charts (feature vs loan status)
+2026-12-06 20:13:03,292 | INFO    | credit_risk.eda | [M2.08] DONE   Bivariate analysis charts (feature vs loan status) in 2.527s
+2026-12-06 20:13:03,294 | INFO    | credit_risk.eda | [M2.10] START  Feature importance chart
+2026-12-06 20:13:03,649 | INFO    | credit_risk.eda | [M2.10] DONE   Feature importance chart in 0.355s
+2026-12-06 20:13:03,655 | INFO    | credit_risk.eda | [M2.10] START  Feature importance chart
+2026-12-06 20:13:04,207 | INFO    | credit_risk.eda | [M2.10] DONE   Feature importance chart in 0.552s
+2026-12-06 20:13:04,208 | INFO    | credit_risk.eda | [M2.11] START  Business interpretation
+2026-12-06 20:13:04,354 | INFO    | credit_risk.eda | Insight: Overall default rate is 21.8% (7,108 of 32,581 loans).
+2026-12-06 20:13:04,383 | INFO    | credit_risk.eda | Insight: Top 5 predictors of default (Random Forest): loan_percent_income, loan_grade, person_income, loan_int_rate, person_home_ownership.
+2026-12-06 20:13:04,399 | INFO    | credit_risk.eda | Insight: loan_percent_income has a moderate positive correlation with default (r = 0.38): higher values go with more defaults.
+2026-12-06 20:13:04,420 | INFO    | credit_risk.eda | Insight: loan_int_rate has a moderate positive correlation with default (r = 0.32): higher values go with more defaults.
+2026-12-06 20:13:04,425 | INFO    | credit_risk.eda | Insight: person_income has a weak negative correlation with default (r = -0.14): lower values go with more defaults.
+2026-12-06 20:13:04,428 | INFO    | credit_risk.eda | Insight: loan_grade shows a strong association with default (Cramér's V = 0.41, p < 0.001).
+2026-12-06 20:13:04,432 | INFO    | credit_risk.eda | Insight: person_income_group shows a moderate association with default (Cramér's V = 0.27, p < 0.001).
+2026-12-06 20:13:04,446 | INFO    | credit_risk.eda | Insight: person_home_ownership shows a moderate association with default (Cramér's V = 0.24, p < 0.001).
+2026-12-06 20:13:04,446 | INFO    | credit_risk.eda | Insight: loan_grade = G defaults at 98.4% (4.51x the average) vs 10.0% for A.
+2026-12-06 20:13:04,447 | INFO    | credit_risk.eda | Insight: person_income_group = <25K defaults at 52.2% (2.39x the average) vs 9.4% for 100-150K.
+2026-12-06 20:13:04,448 | INFO    | credit_risk.eda | Insight: cb_person_default_on_file = Y defaults at 37.8% (1.73x the average) vs 18.4% for N.
+2026-12-06 20:13:04,449 | INFO    | credit_risk.eda | Insight: loan_amnt_group = 20K+ defaults at 34.8% (1.59x the average) vs 18.0% for 5-10K.
+2026-12-06 20:13:04,464 | INFO    | credit_risk.eda | [M2.11] DONE   Business interpretation in 0.255s
+2026-12-06 20:13:04,501 | INFO    | credit_risk.eda | ===== EDA run 20261206T144252Z finished: 30 charts, 8 tables =====
+2026-12-06 20:34:49,967 | INFO    | credit_risk.eda | ===== EDA run 20261206T150449Z started =====
+2026-12-06 20:34:50,044 | INFO    | credit_risk.eda | [M2.01] START  Dataset analysis
+2026-12-06 20:34:50,164 | WARNING | credit_risk.eda | Input has 165 duplicate rows (M1.10 not applied?)
+2026-12-06 20:34:50,164 | WARNING | credit_risk.eda | Input has implausible values {'age_over_100': 5, 'emp_length_over_age_minus_14': 2} (M1.11 not applied?)
+2026-12-06 20:34:50,165 | INFO    | credit_risk.eda | Rows=32581, Cols=12, Default rate=21.82%
+2026-12-06 20:34:50,166 | INFO    | credit_risk.eda | [M2.01] DONE   Dataset analysis in 0.122s
+2026-12-06 20:34:50,167 | INFO    | credit_risk.eda | [M2.02] START  Numerical correlation (Pearson)
+2026-12-06 20:34:50,403 | INFO    | credit_risk.eda | Strong correlation: person_age ~ cb_person_cred_hist_length r=0.86
+2026-12-06 20:34:50,403 | INFO    | credit_risk.eda | Strong correlation: loan_amnt ~ loan_percent_income r=0.57
+2026-12-06 20:34:50,405 | INFO    | credit_risk.eda | [M2.02] DONE   Numerical correlation (Pearson) in 0.238s
+2026-12-06 20:34:50,418 | INFO    | credit_risk.eda | [M2.05] START  Binning (age, income, loan amount)
+2026-12-06 20:34:50,440 | INFO    | credit_risk.eda | person_age_group: {'<=25': 15352, '26-35': 13763, '36-45': 2814, '46-60': 582, '60+': 70}
+2026-12-06 20:34:50,443 | INFO    | credit_risk.eda | person_income_group: {'<25K': 2469, '25-50K': 11613, '50-75K': 9622, '75-100K': 4670, '100-150K': 3070, '150K+': 1137}
+2026-12-06 20:34:50,450 | INFO    | credit_risk.eda | loan_amnt_group: {'<5K': 9489, '5-10K': 12040, '10-15K': 6123, '15-20K': 2789, '20K+': 2140}
+2026-12-06 20:34:50,450 | INFO    | credit_risk.eda | [M2.05] DONE   Binning (age, income, loan amount) in 0.035s
+2026-12-06 20:34:50,665 | INFO    | credit_risk.eda | [M2.03] START  Categorical association (Chi-square + Cramér's V)
+2026-12-06 20:34:51,073 | INFO    | credit_risk.eda | [M2.03] DONE   Categorical association (Chi-square + Cramér's V) in 0.41s
+2026-12-06 20:34:51,081 | INFO    | credit_risk.eda | [M2.06] START  Encoding (loan purpose, home ownership, loan grade)
+2026-12-06 20:34:51,107 | INFO    | credit_risk.eda | Encoded dataset shape: (32581, 20)
+2026-12-06 20:34:51,107 | INFO    | credit_risk.eda | [M2.06] DONE   Encoding (loan purpose, home ownership, loan grade) in 0.031s
+2026-12-06 20:34:51,309 | INFO    | credit_risk.eda | [M2.09] START  Feature importance (Random Forest)

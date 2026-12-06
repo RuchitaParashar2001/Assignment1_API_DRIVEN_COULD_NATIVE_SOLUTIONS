@@ -1,0 +1,5 @@
+,person_home_ownership,loan_intent,loan_grade,cb_person_default_on_file
+person_home_ownership,1.0,0.0874,0.0862,0.0647
+loan_intent,0.0874,1.0,0.0173,0.0116
+loan_grade,0.0862,0.0173,1.0,0.6328
+cb_person_default_on_file,0.0647,0.0116,0.6328,1.0

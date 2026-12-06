@@ -1,0 +1,8 @@
+feature,chi2,dof,p_value,cramers_v,significant_at_5pct
+loan_grade,5609.18,6,0.0,0.4147,True
+person_income_group,2365.73,5,0.0,0.2692,True
+person_home_ownership,1907.98,3,0.0,0.2418,True
+cb_person_default_on_file,1044.44,1,3.934660154785392e-229,0.1791,True
+loan_intent,520.51,5,2.980681669776041e-110,0.1258,True
+loan_amnt_group,452.14,4,1.5002408589487166e-96,0.1173,True
+person_age_group,25.86,4,3.3732115214327704e-05,0.0259,True

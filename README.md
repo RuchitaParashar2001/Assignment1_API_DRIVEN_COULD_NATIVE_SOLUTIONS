@@ -9,3 +9,26 @@ The script displays data types, summary statistics, missing-value counts and nor
 The reusable functions are `ingest_data`, `preprocess_data` and `normalize_data`.
 
 Each successful run replaces the CSVs in `output/` and the log in `logs/` in this checkout.
+
+## Member 2 — Exploratory data analysis
+
+Member 2 covers EDA and feature engineering (activity 1.4). Run it after preprocessing:
+
+```bash
+python -m pip install -r requirements.txt
+python run_preprocessing.py      # Member 1: creates output/cleaned_data.csv
+python run_eda.py                # Member 2: reads it, writes output/eda/
+python -m pytest tests -v        # 16 unit tests for the EDA functions
+```
+
+`run_eda.py` reads `output/cleaned_data.csv` (original units) and saves:
+
+- `output/eda/tables/`: correlation matrix, chi-square and Cramér's V results, binned and encoded datasets, Random Forest feature importance
+- `output/eda/charts/`: 30 charts (heatmaps, histograms, bar charts, default-rate and box plots, feature importance)
+- `output/eda/business_insights.md`: findings and recommendations
+- `output/eda/eda_summary.json`: everything above as JSON, for the APIs (Member 4)
+- `logs/eda.log` and `logs/eda_activity.jsonl`: one entry per EDA step with status and duration, for the cloud dashboard (Member 3)
+
+Use `python run_eda.py --no-charts` for faster scheduled runs. The script exits with code 1 if a step fails.
+
+The reusable entry point is `eda.pipeline.run_eda(source, output_dir, log_dir)`. It accepts a CSV path or a DataFrame and returns the summary dict. Column names and settings are in `eda/config.py`. The write-up is in `member_2_report.md`.
