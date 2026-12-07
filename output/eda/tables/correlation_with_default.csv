@@ -1,0 +1,8 @@
+feature,pearson_r,p_value,abs_r
+loan_percent_income,0.3794,0.0,0.3794
+loan_int_rate,0.3194,0.0,0.3194
+person_income,-0.1444,2.0442081289766325e-151,0.1444
+loan_amnt,0.1054,4.239733182144937e-81,0.1054
+person_emp_length,-0.0822,6.1175251563626205e-50,0.0822
+person_age,-0.0216,9.443967067787151e-05,0.0216
+cb_person_cred_hist_length,-0.0155,0.005060514206008435,0.0155
