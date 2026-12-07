@@ -1,7 +1,7 @@
 {
-  "run_id": "20261206T144252Z",
+  "run_id": "20261207T160014Z",
   "status": "SUCCESS",
-  "completed_at": "2026-12-06T14:43:04.473348+00:00",
+  "completed_at": "2026-12-07T16:00:21.334685+00:00",
   "dataset": {
     "rows": 32581,
     "columns": 12,
@@ -33,19 +33,19 @@
     {
       "feature": "person_income",
       "pearson_r": -0.1444,
-      "p_value": 2.0442081289766325e-151,
+      "p_value": 2.0442081289059584e-151,
       "abs_r": 0.1444
     },
     {
       "feature": "loan_amnt",
       "pearson_r": 0.1054,
-      "p_value": 4.239733182144937e-81,
+      "p_value": 4.23973318206342e-81,
       "abs_r": 0.1054
     },
     {
       "feature": "person_emp_length",
       "pearson_r": -0.0822,
-      "p_value": 6.1175251563626205e-50,
+      "p_value": 6.1175251562731e-50,
       "abs_r": 0.0822
     }
   ],
@@ -110,109 +110,109 @@
   "feature_importance_top10": [
     {
       "feature": "loan_percent_income",
-      "importance": 0.24669,
+      "importance": 0.2459,
       "rank": 1
     },
     {
       "feature": "loan_grade",
-      "importance": 0.17171,
+      "importance": 0.17655,
       "rank": 2
     },
     {
       "feature": "person_income",
-      "importance": 0.15644,
+      "importance": 0.15669,
       "rank": 3
     },
     {
       "feature": "loan_int_rate",
-      "importance": 0.12665,
+      "importance": 0.11856,
       "rank": 4
     },
     {
       "feature": "person_home_ownership_RENT",
-      "importance": 0.06032,
+      "importance": 0.05593,
       "rank": 5
     },
     {
       "feature": "loan_amnt",
-      "importance": 0.05349,
+      "importance": 0.0554,
       "rank": 6
     },
     {
       "feature": "person_home_ownership_MORTGAGE",
-      "importance": 0.02774,
+      "importance": 0.02883,
       "rank": 7
     },
     {
       "feature": "person_emp_length",
-      "importance": 0.0251,
+      "importance": 0.02686,
       "rank": 8
     },
     {
       "feature": "person_home_ownership_OWN",
-      "importance": 0.02176,
+      "importance": 0.02295,
       "rank": 9
     },
     {
-      "feature": "cb_person_default_on_file",
-      "importance": 0.01802,
+      "feature": "person_age",
+      "importance": 0.01777,
       "rank": 10
     }
   ],
   "feature_importance_grouped": [
     {
       "feature": "loan_percent_income",
-      "importance": 0.24669,
+      "importance": 0.2459,
       "rank": 1
     },
     {
       "feature": "loan_grade",
-      "importance": 0.17171,
+      "importance": 0.17655,
       "rank": 2
     },
     {
       "feature": "person_income",
-      "importance": 0.15644,
+      "importance": 0.15669,
       "rank": 3
     },
     {
       "feature": "loan_int_rate",
-      "importance": 0.12665,
+      "importance": 0.11856,
       "rank": 4
     },
     {
       "feature": "person_home_ownership",
-      "importance": 0.11023,
+      "importance": 0.10801,
       "rank": 5
     },
     {
       "feature": "loan_intent",
-      "importance": 0.06462,
+      "importance": 0.06465,
       "rank": 6
     },
     {
       "feature": "loan_amnt",
-      "importance": 0.05349,
+      "importance": 0.0554,
       "rank": 7
     },
     {
       "feature": "person_emp_length",
-      "importance": 0.0251,
+      "importance": 0.02686,
       "rank": 8
     },
     {
-      "feature": "cb_person_default_on_file",
-      "importance": 0.01802,
+      "feature": "person_age",
+      "importance": 0.01777,
       "rank": 9
     },
     {
-      "feature": "person_age",
-      "importance": 0.01628,
+      "feature": "cb_person_default_on_file",
+      "importance": 0.01723,
       "rank": 10
     },
     {
       "feature": "cb_person_cred_hist_length",
-      "importance": 0.01079,
+      "importance": 0.01238,
       "rank": 11
     }
   ],
@@ -227,9 +227,9 @@
     },
     "train_rows": 26064,
     "test_rows": 6517,
-    "accuracy": 0.9165,
-    "f1_default": 0.7972,
-    "roc_auc": 0.9305
+    "accuracy": 0.923,
+    "f1_default": 0.8066,
+    "roc_auc": 0.9303
   },
   "business_insights": {
     "overall_default_rate": 0.2182,

@@ -4,3 +4,4 @@ scipy
 scikit-learn
 matplotlib
 pytest
+prefect>=3.0,<4.0

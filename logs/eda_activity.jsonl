@@ -29,3 +29,29 @@
 {"task_id": "M2.05", "activity": "Binning (age, income, loan amount)", "status": "SUCCESS", "started_at": "2026-12-06T15:04:50.418703+00:00", "duration_s": 0.035}
 {"task_id": "M2.03", "activity": "Categorical association (Chi-square + Cram\u00e9r's V)", "status": "SUCCESS", "started_at": "2026-12-06T15:04:50.665124+00:00", "duration_s": 0.41}
 {"task_id": "M2.06", "activity": "Encoding (loan purpose, home ownership, loan grade)", "status": "SUCCESS", "started_at": "2026-12-06T15:04:51.081080+00:00", "duration_s": 0.031}
+{"task_id": "M2.01", "activity": "Dataset analysis", "status": "SUCCESS", "started_at": "2026-12-07T15:58:09.367995+00:00", "duration_s": 0.079}
+{"task_id": "M2.02", "activity": "Numerical correlation (Pearson)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:09.451904+00:00", "duration_s": 0.031}
+{"task_id": "M2.05", "activity": "Binning (age, income, loan amount)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:09.515228+00:00", "duration_s": 0.012}
+{"task_id": "M2.03", "activity": "Categorical association (Chi-square + Cram\u00e9r's V)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:09.836370+00:00", "duration_s": 0.291}
+{"task_id": "M2.06", "activity": "Encoding (loan purpose, home ownership, loan grade)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:10.133062+00:00", "duration_s": 0.059}
+{"task_id": "M2.09", "activity": "Feature importance (Random Forest)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:10.395128+00:00", "duration_s": 1.04}
+{"task_id": "M2.04", "activity": "Correlation heatmap", "status": "SUCCESS", "started_at": "2026-12-07T15:58:11.439105+00:00", "duration_s": 0.456}
+{"task_id": "M2.04", "activity": "Correlation heatmap", "status": "SUCCESS", "started_at": "2026-12-07T15:58:11.897784+00:00", "duration_s": 0.211}
+{"task_id": "M2.07", "activity": "Univariate analysis charts", "status": "SUCCESS", "started_at": "2026-12-07T15:58:12.108897+00:00", "duration_s": 2.299}
+{"task_id": "M2.08", "activity": "Bivariate analysis charts (feature vs loan status)", "status": "SUCCESS", "started_at": "2026-12-07T15:58:14.406348+00:00", "duration_s": 1.134}
+{"task_id": "M2.10", "activity": "Feature importance chart", "status": "SUCCESS", "started_at": "2026-12-07T15:58:15.541111+00:00", "duration_s": 0.12}
+{"task_id": "M2.10", "activity": "Feature importance chart", "status": "SUCCESS", "started_at": "2026-12-07T15:58:15.661147+00:00", "duration_s": 0.097}
+{"task_id": "M2.11", "activity": "Business interpretation", "status": "SUCCESS", "started_at": "2026-12-07T15:58:15.764652+00:00", "duration_s": 0.014}
+{"task_id": "M2.01", "activity": "Dataset analysis", "status": "SUCCESS", "started_at": "2026-12-07T16:00:14.475077+00:00", "duration_s": 0.079}
+{"task_id": "M2.02", "activity": "Numerical correlation (Pearson)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:14.554262+00:00", "duration_s": 0.036}
+{"task_id": "M2.05", "activity": "Binning (age, income, loan amount)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:14.595800+00:00", "duration_s": 0.013}
+{"task_id": "M2.03", "activity": "Categorical association (Chi-square + Cram\u00e9r's V)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:15.155104+00:00", "duration_s": 0.261}
+{"task_id": "M2.06", "activity": "Encoding (loan purpose, home ownership, loan grade)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:15.427499+00:00", "duration_s": 0.032}
+{"task_id": "M2.09", "activity": "Feature importance (Random Forest)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:15.713712+00:00", "duration_s": 1.067}
+{"task_id": "M2.04", "activity": "Correlation heatmap", "status": "SUCCESS", "started_at": "2026-12-07T16:00:16.786498+00:00", "duration_s": 0.458}
+{"task_id": "M2.04", "activity": "Correlation heatmap", "status": "SUCCESS", "started_at": "2026-12-07T16:00:17.244271+00:00", "duration_s": 0.218}
+{"task_id": "M2.07", "activity": "Univariate analysis charts", "status": "SUCCESS", "started_at": "2026-12-07T16:00:17.464245+00:00", "duration_s": 2.234}
+{"task_id": "M2.08", "activity": "Bivariate analysis charts (feature vs loan status)", "status": "SUCCESS", "started_at": "2026-12-07T16:00:19.700042+00:00", "duration_s": 1.393}
+{"task_id": "M2.10", "activity": "Feature importance chart", "status": "SUCCESS", "started_at": "2026-12-07T16:00:21.089617+00:00", "duration_s": 0.124}
+{"task_id": "M2.10", "activity": "Feature importance chart", "status": "SUCCESS", "started_at": "2026-12-07T16:00:21.217646+00:00", "duration_s": 0.099}
+{"task_id": "M2.11", "activity": "Business interpretation", "status": "SUCCESS", "started_at": "2026-12-07T16:00:21.318900+00:00", "duration_s": 0.015}

@@ -32,3 +32,30 @@ python -m pytest tests -v        # 16 unit tests for the EDA functions
 Use `python run_eda.py --no-charts` for faster scheduled runs. The script exits with code 1 if a step fails.
 
 The reusable entry point is `eda.pipeline.run_eda(source, output_dir, log_dir)`. It accepts a CSV path or a DataFrame and returns the summary dict. Column names and settings are in `eda/config.py`. The write-up is in `member_2_report.md`.
+
+## Member 3 — Prefect DataOps (activity 1.5)
+
+`prefect_flow.py` orchestrates preprocessing followed by the full EDA, including chart
+generation. It writes preprocessing reports and datasets to `output/`, and forwards each
+EDA activity record to the Prefect run logs. The original EDA log files are also kept
+under `logs/`.
+
+Install dependencies and authenticate to your Prefect Cloud workspace:
+
+```bash
+python -m pip install -r requirements.txt
+prefect cloud login
+```
+
+Start and leave the deployment process running:
+
+```bash
+python prefect_flow.py
+```
+
+The flow registers the `credit-risk-every-two-minutes` deployment with a two-minute
+cron schedule. View deployments, scheduled runs, task status, durations, and logs in the
+Prefect Cloud dashboard. The computer or worker running this command must stay online and
+have access to this project and its dataset. Runs are limited to one at a time to avoid
+concurrent writes to the same output files. Run `python -m pytest tests -v` to test the
+preprocessing and EDA tasks.

@@ -21,7 +21,7 @@ def main():
     logs.mkdir(exist_ok=True)
     logging.basicConfig(
         filename=logs / "preprocessing.log",
-        filemode="w",
+        filemode="a",
         level=logging.INFO,
         format="%(levelname)s %(message)s",
     )
