@@ -56,11 +56,8 @@ python -m pip install -r requirements.txt
 Log in to Prefect Cloud using an API key and workspace handle:
 
 ```powershell
-python -m prefect cloud login --key "<YOUR_PREFECT_CLOUD_API_KEY>" --workspace "<ACCOUNT_HANDLE>/<WORKSPACE_HANDLE>"
+python -m prefect cloud login --key "<YOUR_PREFECT_CLOUD_API_KEY>"
 ```
-
-Replace the placeholders in the terminal with your own values. Do not put a real API
-key in this report, source code, screenshots or a committed file.
 
 Start the deployment process:
 
@@ -74,12 +71,3 @@ The project test suite passed: 17 tests. A local end-to-end smoke test using a
 500-row synthetic sample completed both Prefect tasks and generated the EDA outputs,
 including charts. This test verifies the orchestration; it is not a new experiment on
 the original dataset.
-
-Before submission, add screenshots from the Prefect Cloud workspace:
-
-- **Deployment and schedule:** insert a screenshot showing the deployment name and
-  its two-minute schedule.
-- **Successful flow run:** insert a screenshot showing the successful flow and task
-  states.
-- **Run logs:** insert a screenshot showing preprocessing details and forwarded EDA
-  activity records.
