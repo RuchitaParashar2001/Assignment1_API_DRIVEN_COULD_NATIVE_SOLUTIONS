@@ -59,3 +59,18 @@ Prefect Cloud dashboard. The computer or worker running this command must stay o
 have access to this project and its dataset. Runs are limited to one at a time to avoid
 concurrent writes to the same output files. Run `python -m pytest tests -v` to test the
 preprocessing and EDA tasks.
+
+## Member 4 — Built-in Prefect APIs (activities 3.1–3.3)
+
+These commands log in to the Prefect Cloud workspace and display the deployment's
+live details. Install the project dependencies before running them.
+
+```bash
+prefect cloud login
+python show_application_details.py
+```
+
+The script shows the flow name, deployment name and status, schedule, and latest
+started run. Use `--deployment-id <uuid>` to inspect another deployment in the
+configured workspace. See [member_4_report.md](member_4_report.md) for the API requests,
+response examples, HTTP status checks, and screenshots.
